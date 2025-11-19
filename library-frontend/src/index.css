@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  @apply bg-gradient-to-br from-[#0a0f24] via-[#0f1b40] to-[#12245a];
+  @apply min-h-screen;
+}
